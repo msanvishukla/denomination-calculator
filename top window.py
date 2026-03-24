@@ -1,0 +1,16 @@
+from tkinter import *
+w = Tk()
+w.title("Main")
+w.geometry("400x300")
+def top_wind():
+    l = Toplevel()
+    l.title("Top wndow")
+    l.geometry("100x50")
+    x = Label(l,text = "This is a top level window")
+    x.pack(l)
+    l.mainloop()
+y = Label(w,text = "This is the main window")
+b = Button(w,text = "Click here to open the top window", command = top_wind)
+y.pack()
+b.pack()
+w.mainloop()
